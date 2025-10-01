@@ -1,0 +1,92 @@
+.logo img{
+    width: 130px;
+}
+.pho{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background-color: #facd84 ;
+    position: absolute;
+    opacity: 50%;
+}
+.pho::before{
+    content: "";
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background-color: orange;
+    position: absolute;
+    top:20px;
+    right:25px;
+    opacity: 50%;
+}
+.mob{
+    z-index: 1;
+    position: relative;
+}
+.sec2{
+    padding-top: 100px;
+}
+.first,.second{
+    margin-top: 100px;
+}
+@media screen and (max-width:840px){
+    .logo img{
+    width: 80px;
+}
+}
+@media screen and (max-width:550px){
+    .logo img{
+    width: 40px;
+
+}
+.pho{
+    width: 200px;
+    height: 200px;
+}
+.pho::before{
+    width: 150px;
+    height: 150px;
+}
+.mob{
+    width: 130px;
+    height: 250px;
+}
+}
+.sec9_logo{
+    width: 24px;
+    height: 21px;
+}
+.heading{
+    width: 100px;
+}
+.one,.two{
+    transition: transform 1s ease;
+}
+.one:hover,.two:hover{
+    transform: translateY(-50px);
+}
+.photos{
+    width: 200px;
+    height: 180px;
+    transition: 1s;
+}
+.photos:hover{
+    scale: 1.1;
+}
+.circle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+.button14{
+    background-color:rgb(175, 52, 52);
+    transition: 1s;
+}
+.button14:hover{
+    color: brown;
+    background-color: white;
+}
